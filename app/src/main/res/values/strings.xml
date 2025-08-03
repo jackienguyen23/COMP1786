@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal Yoga Admin</string>
+    <string name="class_name">Class Name</string>
+    <string name="day_of_week">Day of Week</string>
+    <string name="time">Time</string>
+    <string name="capacity">Capacity</string>
+    <string name="duration">Duration (min)</string>
+    <string name="price">Price (£)</string>
+    <string name="type">Class Type</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="equipment">Equipment</string>
+    <string name="description">Description</string>
+    <string name="date">Date</string>
+    <string name="teacher">Teacher</string>
+    <string name="comments">Comments</string>
+    <string name="add_class">Add Class</string>
+    <string name="edit_class">Edit Class</string>
+    <string name="add_instance">Add Instance</string>
+    <string name="edit_instance">Edit Instance</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="search">Search</string>
+    <string name="reset_database">Reset Database</string>
+    <string name="bulk_delete">Delete Selected</string>
+
+    <string name="equipment_yoga_mat">Yoga Mat</string>
+    <string name="equipment_strap">Strap</string>
+    <string name="equipment_block">Block</string>
+    <string name="equipment_bolster">Bolster</string>
+</resources>
